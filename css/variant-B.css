@@ -1,0 +1,38 @@
+/* ═══════════════════════════════════════════════════════════
+   Variant B — Neon Anatomy
+   Dark mode, vibrant accents, futuristic
+   ═══════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --font-heading: 'Space Grotesk', -apple-system, sans-serif;
+  --font-body: 'DM Sans', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --bg-primary: #0C0E12;
+  --bg-alt: #13161C;
+  --bg-dark: #080A0E;
+  --card-bg: #181B22;
+  --card-border: rgba(139, 92, 246, 0.15);
+  --card-shadow-hover: 0 12px 40px rgba(139, 92, 246, 0.12);
+
+  --text-primary: #E2E8F0;
+  --text-heading: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+  --text-on-dark: #E2E8F0;
+
+  --accent-primary: #8B5CF6;
+  --accent-secondary: #06B6D4;
+  --accent-tertiary: #FBBF24;
+  --accent-on-dark: #8B5CF6;
+  --btn-text: #fff;
+
+  --nav-bg: rgba(12, 14, 18, 0.85);
+  --border-subtle: rgba(139, 92, 246, 0.08);
+  --footer-bg: #13161C;
+  --hero-overlay: linear-gradient(135deg, rgba(12,14,18,0.93) 0%, rgba(12,14,18,0.7) 40%, rgba(12,14,18,0.35) 100%);
+
+  --font-base: 1.05rem;
+}

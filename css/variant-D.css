@@ -1,0 +1,38 @@
+/* ═══════════════════════════════════════════════════════════
+   Variant D — Renaissance Scholar
+   Warm academic palette: parchment, walnut, copper, forest
+   ═══════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Fira+Code:wght@400;500&display=swap');
+
+:root {
+  --font-heading: 'Crimson Pro', Georgia, serif;
+  --font-body: 'Source Sans 3', -apple-system, sans-serif;
+  --font-mono: 'Fira Code', monospace;
+
+  --bg-primary: #F8F4ED;
+  --bg-alt: #F0EBE1;
+  --bg-dark: #1A1510;
+  --card-bg: #FFFDF8;
+  --card-border: rgba(184, 115, 51, 0.15);
+  --card-shadow-hover: 0 12px 40px rgba(44, 24, 16, 0.10);
+
+  --text-primary: #2C1810;
+  --text-heading: #1A1510;
+  --text-secondary: #5C4033;
+  --text-muted: #8B7355;
+  --text-on-dark: #E8DFD0;
+
+  --accent-primary: #B87333;
+  --accent-secondary: #1B4332;
+  --accent-tertiary: #8B2500;
+  --accent-on-dark: #D4A853;
+  --btn-text: #fff;
+
+  --nav-bg: rgba(248, 244, 237, 0.88);
+  --border-subtle: rgba(184, 115, 51, 0.08);
+  --footer-bg: #F0EBE1;
+  --hero-overlay: linear-gradient(135deg, rgba(248,244,237,0.92) 0%, rgba(248,244,237,0.72) 40%, rgba(248,244,237,0.35) 100%);
+
+  --font-base: 1.05rem;
+}

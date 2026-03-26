@@ -1,0 +1,38 @@
+/* ═══════════════════════════════════════════════════════════
+   Variant A — Pacific Biomedical
+   UCSD coastal palette: deep navy, teal, warm sand
+   ═══════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --bg-primary: #F5F0E8;
+  --bg-alt: #EDE8DD;
+  --bg-dark: #0A1628;
+  --card-bg: #FEFCF8;
+  --card-border: rgba(0, 106, 150, 0.12);
+  --card-shadow-hover: 0 12px 40px rgba(0, 106, 150, 0.10);
+
+  --text-primary: #1E293B;
+  --text-heading: #0A1628;
+  --text-secondary: #475569;
+  --text-muted: #94A3B8;
+  --text-on-dark: #E2E8F0;
+
+  --accent-primary: #006A96;
+  --accent-secondary: #2DD4BF;
+  --accent-tertiary: #B87333;
+  --accent-on-dark: #2DD4BF;
+  --btn-text: #fff;
+
+  --nav-bg: rgba(245, 240, 232, 0.85);
+  --border-subtle: rgba(0, 106, 150, 0.08);
+  --footer-bg: #EDE8DD;
+  --hero-overlay: linear-gradient(135deg, rgba(245,240,232,0.92) 0%, rgba(245,240,232,0.7) 40%, rgba(245,240,232,0.3) 100%);
+
+  --font-base: 1.05rem;
+}
